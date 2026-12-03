@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f6f5fb"><title>Verb Club — неправильные глаголы</title><style>
+:root{--bg:#f6f5fb;--paper:#fff;--ink:#25243b;--muted:#69677d;--line:#e6e3ef;--accent:#6351d5;--pale:#eeebff;--green:#16774b;--red:#b63450}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a69af9;outline-offset:3px}button:disabled{opacity:.5;cursor:default}.shell{max-width:980px;margin:auto;padding:28px 20px 50px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:26px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:23px;letter-spacing:-.7px}.logo{background:var(--accent);color:white;display:grid;place-items:center;width:39px;height:39px;border-radius:13px;font-size:20px}.tag{font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.04em}.tabs{display:flex;gap:5px;background:#eae7f3;border-radius:14px;padding:4px;margin-bottom:22px}.tabs button{flex:1;background:none;border:0;border-radius:10px;padding:10px 6px;color:var(--muted);font-weight:650;font-size:14px}.tabs button.active{background:white;color:var(--accent);box-shadow:0 2px 6px #2820400c}.hero{padding:8px 0 17px}h1{font-size:clamp(28px,5vw,39px);line-height:1.13;letter-spacing:-1.3px;margin:0 0 9px}h2{font-size:22px;letter-spacing:-.4px;margin:0 0 12px}p{margin:0 0 12px}.muted{color:var(--muted)}.layout{display:grid;grid-template-columns: minmax(0,1.7fr) minmax(0,1fr);gap:18px}.card{background:var(--paper);border:1px solid var(--line);border-radius:23px;padding:24px;box-shadow:0 5px 24px #29204406}.settings{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}label,.small{font-size:13px;font-weight:650;color:var(--muted)}select,input{width:100%;border:1px solid #dcd8e9;background:#fff;border-radius:12px;color:var(--ink);padding:11px 12px;min-width:0}select{margin-top:5px}input{font-size:18px;font-weight:600}input::placeholder{font-size:15px;font-weight:400;color:#88859a}input.good{border-color:var(--green);background:#effaf4}input.bad{border-color:var(--red);background:#fff1f4}.bar{height:8px;background:#eeeaf5;border-radius:10px;overflow:hidden;margin:10px 0 24px}.bar>div{height:100%;background:var(--accent);border-radius:10px;transition:width .25s}.between{display:flex;justify-content:space-between;gap:8px;align-items:center}.word{text-align:center;margin:15px 0 24px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}.verb{font-size:clamp(37px,7vw,55px);font-weight:850;line-height:1.15;letter-spacing:-1.8px;margin:8px 0 4px;overflow-wrap:anywhere}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fields label{display:block}.fields input{margin-top:5px}.actions{display:flex;gap:9px;margin-top:18px;flex-wrap:wrap}.btn{border:0;border-radius:13px;padding:12px 16px;font-weight:750;background:var(--accent);color:#fff}.btn.primary{flex:1}.btn.secondary{background:var(--pale);color:var(--accent)}.btn.ghost{background:none;color:var(--muted);border:1px solid var(--line)}.feedback{border-radius:13px;padding:13px 15px;margin-top:15px;font-size:14px;white-space:pre-line}.feedback:empty{display:none}.feedback.ok{background:#e8f7ef;color:#166441}.feedback.err{background:#fff0f3;color:#932d45}.feedback.hint{background:var(--pale);color:#4d3bb2}.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0 20px}.stat{background:#f7f6fb;border-radius:15px;padding:13px}.num{font-size:29px;font-weight:850;letter-spacing:-.7px}.side .btn{width:100%;margin-top:10px}.note{font-size:13px;color:var(--muted);margin:16px 0 0}.divider{height:1px;background:var(--line);margin:18px 0}.hidden{display:none!important}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}th,td{padding:12px 9px;border-bottom:1px solid var(--line)}th{font-size:12px;color:var(--muted)}td:first-child{font-weight:750}td:last-child{color:var(--muted)}.search{margin:0 0 14px;font-size:16px}.empty{text-align:center;padding:35px 5px}.pill{display:inline-block;background:var(--pale);color:var(--accent);padding:4px 9px;border-radius:8px;font-size:12px;font-weight:750}.result{text-align:center;padding:20px 0}.result .verb{color:var(--accent)}footer{text-align:center;color:var(--muted);font-size:12px;margin-top:25px}@media(max-width:680px){.shell{padding:20px 13px 35px}.layout{grid-template-columns:1fr}.card{padding:19px;border-radius:20px}.tag{display:none}.hero{padding-top:2px}.settings{gap:8px}.fields{gap:9px}.tabs button{font-size:13px}.verb{font-size:43px}th,td{padding:10px 6px;font-size:12px}}
+</style></head><body><main class="shell"><header><div class="brand"><div class="logo">V</div>Verb Club<span class="tag"> / ENGLISH PRACTICE</span></div><span class="pill" id="totalBadge"></span></header><nav class="tabs" aria-label="Разделы"><button class="active" data-tab="practice">Тренировка</button><button data-tab="dictionary">Словарь</button><button data-tab="mistakes">Мои ошибки <span id="errorBadge"></span></button></nav><section id="practice"><div class="hero"><h1>Прокачай неправильные глаголы.</h1><p class="muted">Вспоминай формы, печатай их сама и учись на ошибках.</p></div><div class="layout"><div class="card"><div class="settings"><label>Уровень<select id="level"><option value="1">Базовый</option><option value="2">Средний</option><option value="3">Продвинутый</option><option value="0">Все глаголы</option></select></label><label>Режим<select id="mode"><option value="forms">Вторая и третья формы</option><option value="all">Все три формы по переводу</option><option value="past">Только вторая форма</option><option value="part">Только третья форма</option></select></label></div><div class="between"><label>Длина тренировки<select id="length"><option value="10">10 глаголов</option><option value="20">20 глаголов</option><option value="999">Весь уровень</option></select></label><button class="btn ghost" id="restart">Начать заново</button></div><div class="divider"></div><div id="question"><div class="between small"><span id="position"></span><span id="roundScore"></span></div><div class="bar" role="progressbar" aria-label="Прогресс тренировки" aria-valuemin="0" aria-valuemax="100" id="progress"><div id="progressFill"></div></div><div class="word"><div class="eyebrow" id="promptLabel"></div><div class="verb" id="prompt"></div><div class="muted" id="translation"></div></div><form id="answerForm" autocomplete="off"><div class="fields" id="fields"></div><div class="actions"><button type="submit" class="btn primary" id="check">Проверить</button><button type="button" class="btn secondary" id="hint">Подсказка</button><button type="button" class="btn ghost" id="skip">Пропустить</button></div></form><div class="feedback" id="feedback" role="status" aria-live="polite"></div></div><div id="finished" class="hidden result"><div class="eyebrow">Тренировка завершена</div><div class="verb" id="finalScore"></div><p id="finalText"></p><div class="actions"><button class="btn primary" id="again">Ещё раз</button><button class="btn secondary" id="finalErrors">Повторить ошибки</button></div></div></div><aside class="card side"><div class="eyebrow">Твой прогресс</div><h2 style="margin-top:6px">Каждая попытка считается</h2><div class="stats"><div class="stat"><div class="num" id="attempts">0</div><div class="small">Попыток</div></div><div class="stat"><div class="num" id="accuracy">—</div><div class="small">Точность</div></div><div class="stat"><div class="num" id="learned">0</div><div class="small">Освоено</div></div><div class="stat"><div class="num" id="streak">0</div><div class="small">Серия подряд</div></div></div><button class="btn secondary" id="review">Работа над ошибками</button><button class="btn ghost" id="reset">Сбросить статистику</button><p class="note">Глагол считается освоенным после двух правильных ответов подряд в режиме с обеими формами (или всеми тремя). Прогресс хранится на этом устройстве, если браузер разрешает локальное сохранение.</p></aside></div></section><section id="dictionary" class="hidden"><div class="hero"><h1>Словарь глаголов</h1><p class="muted">Три формы и перевод. Можно искать по английскому или русскому слову.</p></div><div class="card"><input class="search" id="search" placeholder="Поиск: go, went, идти…" aria-label="Поиск глагола"><div class="tablewrap"><table><thead><tr><th>Infinitive (V1)</th><th>Past Simple (V2)</th><th>Past Participle (V3)</th><th>Перевод</th></tr></thead><tbody id="dictionaryRows"></tbody></table></div></div></section><section id="mistakes" class="hidden"><div class="hero"><h1>Мои ошибки</h1><p class="muted">Здесь остаются глаголы, которые нужно повторить.</p></div><div class="card"><div class="between"><h2 id="mistakeTitle">Список ошибок</h2><button class="btn" id="mistakeStart">Повторить</button></div><div id="mistakeBody"></div></div></section><footer>Verb Club · маленькие шаги каждый день</footer></main>
+<script>
+const raw=`1|be|was/were|been|быть
+1|become|became|become|становиться
+1|begin|began|begun|начинать
+1|break|broke|broken|ломать
+1|bring|brought|brought|приносить
+1|buy|bought|bought|покупать
+1|come|came|come|приходить
+1|do|did|done|делать
+1|drink|drank|drunk|пить
+1|eat|ate|eaten|есть
+1|feel|felt|felt|чувствовать
+1|find|found|found|находить
+1|get|got|got/gotten|получать
+1|give|gave|given|давать
+1|go|went|gone|идти, ехать
+1|have|had|had|иметь
+1|hear|heard|heard|слышать
+1|know|knew|known|знать
+1|leave|left|left|уходить, оставлять
+1|make|made|made|делать, создавать
+1|meet|met|met|встречать
+1|read|read|read|читать
+1|run|ran|run|бежать
+1|say|said|said|говорить
+1|see|saw|seen|видеть
+1|sit|sat|sat|сидеть
+1|sleep|slept|slept|спать
+1|speak|spoke|spoken|говорить
+1|take|took|taken|брать
+1|tell|told|told|рассказывать
+1|think|thought|thought|думать
+1|write|wrote|written|писать
+2|build|built|built|строить
+2|catch|caught|caught|ловить
+2|choose|chose|chosen|выбирать
+2|cost|cost|cost|стоить
+2|cut|cut|cut|резать
+2|draw|drew|drawn|рисовать
+2|drive|drove|driven|водить машину
+2|fall|fell|fallen|падать
+2|fly|flew|flown|летать
+2|forget|forgot|forgotten|забывать
+2|grow|grew|grown|расти
+2|hold|held|held|держать
+2|keep|kept|kept|хранить
+2|learn|learnt/learned|learnt/learned|учить, узнавать
+2|lose|lost|lost|терять
+2|pay|paid|paid|платить
+2|put|put|put|класть
+2|ride|rode|ridden|ездить верхом
+2|sell|sold|sold|продавать
+2|send|sent|sent|отправлять
+2|sing|sang|sung|петь
+2|stand|stood|stood|стоять
+2|swim|swam|swum|плавать
+2|teach|taught|taught|преподавать
+2|throw|threw|thrown|бросать
+2|understand|understood|understood|понимать
+2|wake|woke/waked|woken/waked|просыпаться, будить
+2|wear|wore|worn|носить одежду
+2|win|won|won|побеждать
+3|beat|beat|beaten|бить, побеждать соперника
+3|bend|bent|bent|сгибать
+3|bite|bit|bitten|кусать
+3|bleed|bled|bled|кровоточить
+3|blow|blew|blown|дуть
+3|burn|burnt/burned|burnt/burned|гореть, жечь
+3|deal|dealt|dealt|иметь дело
+3|dig|dug|dug|копать
+3|feed|fed|fed|кормить
+3|fight|fought|fought|бороться
+3|freeze|froze|frozen|замерзать
+3|hide|hid|hidden|прятать
+3|hit|hit|hit|ударять
+3|hurt|hurt|hurt|причинять боль
+3|lead|led|led|вести
+3|lend|lent|lent|давать взаймы
+3|let|let|let|позволять
+3|lie|lay|lain|лежать
+3|light|lit/lighted|lit/lighted|зажигать
+3|mean|meant|meant|означать
+3|rise|rose|risen|подниматься
+3|seek|sought|sought|искать
+3|set|set|set|устанавливать
+3|shake|shook|shaken|трясти
+3|shine|shone/shined|shone/shined|сиять, полировать
+3|shoot|shot|shot|стрелять
+3|shut|shut|shut|закрывать
+3|sink|sank/sunk|sunk|тонуть
+3|smell|smelt/smelled|smelt/smelled|пахнуть
+3|spread|spread|spread|распространять
+3|steal|stole|stolen|красть
+3|stick|stuck|stuck|приклеивать, застревать
+3|strike|struck|struck/stricken|ударять, поражать
+3|tear|tore|torn|рвать
+3|withdraw|withdrew|withdrawn|снимать, отзывать`;
+const verbs=raw.split('\n').map(s=>{let [level,v1,v2,v3,ru]=s.split('|');return {level:+level,v1,v2,v3,ru}}), $=id=>document.getElementById(id), key='verbclub-v1';
+let stats={attempts:0,correct:0,streak:0,master:{},errors:{}}, storage=true;try{const saved=JSON.parse(localStorage.getItem(key));if(saved&&typeof saved==='object')stats={...stats,...saved}}catch(e){storage=false}function save(){try{localStorage.setItem(key,JSON.stringify(stats))}catch(e){storage=false}}let queue=[],i=0,score=0,checked=false,assisted=false,reviewing=false,roundMode='forms';
+function shuffle(a){a=[...a];for(let j=a.length-1;j>0;j--){let k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]]}return a}
+function showTab(tab){for(const name of ['practice','dictionary','mistakes'])$(name).classList.toggle('hidden',name!==tab);document.querySelectorAll('[data-tab]').forEach(b=>{b.classList.toggle('active',b.dataset.tab===tab);b.setAttribute('aria-current',b.dataset.tab===tab?'page':'false')});if(tab==='mistakes')renderMistakes();if(tab==='dictionary')renderDictionary()}
+function updateStats(){$('attempts').textContent=stats.attempts;$('accuracy').textContent=stats.attempts?Math.round(stats.correct/stats.attempts*100)+'%':'—';$('streak').textContent=stats.streak;$('learned').textContent=Object.values(stats.master).filter(n=>n>=2).length;$('errorBadge').textContent=Object.keys(stats.errors).length?'('+Object.keys(stats.errors).length+')':'';$('review').disabled=!Object.keys(stats.errors).length;$('finalErrors').disabled=$('review').disabled}
+function start(review=false){reviewing=review;roundMode=review?'forms':$('mode').value;let n=+$('level').value;let pool=review?verbs.filter(v=>stats.errors[v.v1]):verbs.filter(v=>!n||v.level===n);if(!pool.length){showTab('mistakes');return}queue=shuffle(pool).slice(0,review?pool.length:+$('length').value);i=0;score=0;showTab('practice');renderQuestion()}
+const formLabels={v1:'Infinitive · V1',v2:'Past Simple · V2',v3:'Past Participle · V3'};function keys(){return roundMode==='all'?['v1','v2','v3']:roundMode==='past'?['v2']:roundMode==='part'?['v3']:['v2','v3']}
+function renderQuestion(){checked=false;assisted=false;$('question').classList.remove('hidden');$('finished').classList.add('hidden');$('feedback').textContent='';$('feedback').className='feedback';const v=queue[i];$('position').textContent=(reviewing?'Ошибки · ':'Глагол ')+(i+1)+' / '+queue.length;$('roundScore').textContent='Верно: '+score;$('progressFill').style.width=(i/queue.length*100)+'%';$('progress').setAttribute('aria-valuenow',Math.round(i/queue.length*100));$('promptLabel').textContent=roundMode==='all'?'Переведи на английский':'Infinitive · V1';$('prompt').textContent=roundMode==='all'?v.ru:v.v1;$('translation').textContent=roundMode==='all'?'Напиши все три формы':v.ru;$('fields').innerHTML=keys().map(k=>`<label for="${k}">${formLabels[k]}<input id="${k}" placeholder="Напиши форму" autocapitalize="none" spellcheck="false" autocorrect="off" lang="en" autocomplete="off"></label>`).join('');$('fields').style.gridTemplateColumns=keys().length===1?'1fr':keys().length===3?'1fr':'1fr 1fr';$('check').textContent='Проверить';$('skip').classList.remove('hidden');$('hint').classList.remove('hidden')}
+function normalized(s){return s.trim().toLowerCase().replace(/\s*\/\s*/g,'/').replace(/\s*[,;]\s*/g,'/')}
+function match(value,correct){const allowed=correct.split('/');const parts=normalized(value).split('/');return parts.every(p=>allowed.includes(p))&&parts.length>0&&new Set(parts).size===parts.length}
+function grade(skip=false){if(checked){next();return}const v=queue[i],ks=keys();if(!skip&&ks.some(k=>!$(k).value.trim())){$('feedback').className='feedback hint';$('feedback').textContent='Заполни все поля или нажми «Пропустить».';$(ks.find(k=>!$(k).value.trim())).focus();return}let all=!skip;for(const k of ks){const ok=!skip&&match($(k).value,v[k]);all=all&&ok;$(k).classList.add(ok?'good':'bad');$(k).readOnly=true}const success=all&&!assisted;const full=ks.includes('v2')&&ks.includes('v3');stats.attempts++;if(success){score++;stats.correct++;stats.streak++;if(full){stats.master[v.v1]=(stats.master[v.v1]||0)+1;delete stats.errors[v.v1]}}else{stats.streak=0;stats.master[v.v1]=0;stats.errors[v.v1]=(stats.errors[v.v1]||0)+1}save();updateStats();checked=true;$('roundScore').textContent='Верно: '+score;$('progressFill').style.width=((i+1)/queue.length*100)+'%';$('progress').setAttribute('aria-valuenow',Math.round((i+1)/queue.length*100));$('feedback').className='feedback '+(success?'ok':all?'hint':'err');$('feedback').textContent=(success?'Отлично!':all?'Верно с подсказкой — повторим позже.':skip?'Запомни формы:':'Проверь правильные формы:')+'\n'+[v.v1,v.v2,v.v3].join(' — ')+(v.v1==='be'?'\nWas — I/he/she/it; were — you/we/they.':'')+(v.v1==='read'?'\nV1 произносится /riːd/, V2 и V3 — /red/.':'');$('check').textContent=i===queue.length-1?'Посмотреть результат':'Следующий глагол';$('skip').classList.add('hidden');$('hint').classList.add('hidden');$('check').focus()}
+function next(){i++;if(i<queue.length){renderQuestion();$(keys()[0]).focus()}else{$('question').classList.add('hidden');$('finished').classList.remove('hidden');$('finalScore').textContent=score+' / '+queue.length;$('finalText').textContent=score===queue.length?'Все ответы правильные! Отличная работа.':'Без подсказок верно: '+Math.round(score/queue.length*100)+'%. Ошибки сохранены для повторения.';updateStats()}}
+function hint(){if(checked)return;assisted=true;let v=queue[i];$('feedback').className='feedback hint';$('feedback').textContent=keys().map(k=>formLabels[k]+': '+v[k].split('/').map(w=>w[0]+'… ('+w.length+' букв)').join(' / ')).join('\n')}
+function renderDictionary(){let q=$('search').value.toLowerCase().trim();let found=verbs.filter(v=>[v.v1,v.v2,v.v3,v.ru].some(s=>s.includes(q))).sort((a,b)=>a.v1.localeCompare(b.v1));$('dictionaryRows').innerHTML=found.length?found.map(v=>`<tr><td>${v.v1}</td><td>${v.v2}</td><td>${v.v3}</td><td>${v.ru}</td></tr>`).join(''):'<tr><td colspan="4">Ничего не найдено</td></tr>'}
+function renderMistakes(){let found=verbs.filter(v=>stats.errors[v.v1]);$('mistakeTitle').textContent='Глаголы для повторения: '+found.length;$('mistakeStart').disabled=!found.length;$('mistakeBody').innerHTML=found.length?'<div class="tablewrap"><table><thead><tr><th>V1</th><th>V2</th><th>V3</th><th>Ошибок</th></tr></thead><tbody>'+found.map(v=>`<tr><td>${v.v1}</td><td>${v.v2}</td><td>${v.v3}</td><td>${stats.errors[v.v1]}</td></tr>`).join('')+'</tbody></table></div>':'<div class="empty"><div style="font-size:38px">✦</div><h2>Пока ошибок нет</h2><p class="muted">Начни тренировку — сложные глаголы появятся здесь автоматически.</p><button class="btn secondary" id="emptyStart">К тренировке</button></div>';if($('emptyStart'))$('emptyStart').onclick=()=>showTab('practice')}
+$('answerForm').addEventListener('submit',e=>{e.preventDefault();grade()});$('skip').onclick=()=>grade(true);$('hint').onclick=hint;$('restart').onclick=()=>start();$('again').onclick=()=>start(reviewing&&Object.keys(stats.errors).length>0);for(const id of ['review','finalErrors','mistakeStart'])$(id).onclick=()=>start(true);for(const id of ['level','mode','length'])$(id).onchange=()=>start();document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>showTab(b.dataset.tab));$('search').oninput=renderDictionary;$('reset').onclick=()=>{if(confirm('Удалить всю статистику и список ошибок?')){stats={attempts:0,correct:0,streak:0,master:{},errors:{}};save();updateStats();start()}};$('totalBadge').textContent=verbs.length+' глаголов';updateStats();start();
+</script></body></html>
